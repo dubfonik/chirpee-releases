@@ -3,6 +3,27 @@
     <channel>
         <title>Chirpee</title>
         <item>
+            <title>0.4</title>
+            <pubDate>Thu, 10 Dec 2026 22:01:04 +1100</pubDate>
+            <sparkle:version>5</sparkle:version>
+            <sparkle:shortVersionString>0.4</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.2</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- Chirpee now needs macOS 14.2 or later.
+- The bottom of the menu shows which version of Chirpee you're running.
+- New: Meetings. Turn them on in Settings › General, and Start Meeting in the menu records your mic and the call's sound, then writes what was said into Meeting Notes, a Markdown file in a folder you choose. macOS asks once for System Audio Recording so Chirpee can hear the call. Dictation keeps working during a Meeting.
+- After a Meeting, a window lets you hear each Speaker, name them and give the Meeting a title. Chirpee learns your voice from your Dictations so your own lines say "Me". Name Speakers in the menu opens it again later.
+- Chirpee can write a Meeting Summary, with decisions and action items, beside the notes. Turn on "Write a Meeting Summary" under Meetings; it uses your Cleanup API key and sends the transcript, never the audio.
+- A Meeting's audio is kept for the number of days you choose in Settings, then deleted. Meeting Notes are never deleted.
+]]></description>
+            <enclosure url="https://raw.githubusercontent.com/dubfonik/chirpee-releases/main/Chirpee-0.4-5.zip" length="15107301" type="application/octet-stream" sparkle:edSignature="/Yy0DA+PhR40n0JtNuQL5kLCTTeIMriapacbXgi378ZDjPx0HySR4PoTwCcmB/hdKvlYCKvJ4wfmaigrjex8AQ=="/>
+            <sparkle:deltas>
+                <enclosure url="https://raw.githubusercontent.com/dubfonik/chirpee-releases/main/Chirpee5-4.delta" sparkle:deltaFrom="4" length="3696398" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="ZxZ6XRZL3WcqeplCrBN/397UxTAyZKjMMXblcFzvWMYX6kyucBFgZO5BySKYtPMX4lTdP3azGT/bDQAwVXZGAA=="/>
+                <enclosure url="https://raw.githubusercontent.com/dubfonik/chirpee-releases/main/Chirpee5-3.delta" sparkle:deltaFrom="3" length="3944246" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="K1pOIujopVgvenHpHieyiqzDVu9ORUaPhYSB3lPK/sZjHaMMRFZbIVptNWC2Q/W0+zT/00O0riF7HeTrdJZgCw=="/>
+                <enclosure url="https://raw.githubusercontent.com/dubfonik/chirpee-releases/main/Chirpee5-2.delta" sparkle:deltaFrom="2" length="3987774" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="KZCd6mOmVN8ucPATGwPybkWUlwHOKdiN7sdmnfA2g6nNiFc3pTxb5ehWITbh8sB2iAXCNtUqGnHaPoHaLSImDA=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.3</title>
             <pubDate>Tue, 24 Nov 2026 13:46:16 +1100</pubDate>
             <sparkle:version>4</sparkle:version>

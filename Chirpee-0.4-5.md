@@ -1,0 +1,6 @@
+- Chirpee now needs macOS 14.2 or later.
+- The bottom of the menu shows which version of Chirpee you're running.
+- New: Meetings. Turn them on in Settings › General, and Start Meeting in the menu records your mic and the call's sound, then writes what was said into Meeting Notes, a Markdown file in a folder you choose. macOS asks once for System Audio Recording so Chirpee can hear the call. Dictation keeps working during a Meeting.
+- After a Meeting, a window lets you hear each Speaker, name them and give the Meeting a title. Chirpee learns your voice from your Dictations so your own lines say "Me". Name Speakers in the menu opens it again later.
+- Chirpee can write a Meeting Summary, with decisions and action items, beside the notes. Turn on "Write a Meeting Summary" under Meetings; it uses your Cleanup API key and sends the transcript, never the audio.
+- A Meeting's audio is kept for the number of days you choose in Settings, then deleted. Meeting Notes are never deleted.
