@@ -4,6 +4,26 @@
         <title>Chirpee</title>
         <item>
             <title>0.4</title>
+            <pubDate>Fri, 11 Dec 2026 16:01:53 +1100</pubDate>
+            <sparkle:version>6</sparkle:version>
+            <sparkle:shortVersionString>0.4</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.2</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- Settings… now comes to the front when the Settings window is already open behind another app.
+- Open Trace now brings the Trace viewer to the front, instead of sometimes opening it behind other apps.
+- While a Meeting records, its time in the menu bar is no longer red, so it's quieter when you share your screen.
+- Meetings have their own section in Settings, which shows whether System Audio Recording is allowed, and a ⚠ beside Meetings when something stops a Meeting or its summary from working. General is back to the essentials.
+- The menu has one Meetings button: ⋯ beside Start Meeting reopens your latest Meetings' notes, names or summaries, Stop Meeting shows the time, and Settings › Meetings lists every Meeting still kept.
+]]></description>
+            <enclosure url="https://raw.githubusercontent.com/dubfonik/chirpee-releases/main/Chirpee-0.4-6.zip" length="15148328" type="application/octet-stream" sparkle:edSignature="3WTH7Way5xroKiRdYKTDJQyROcp/cEVpOBDA2aY++bnfYnNa9m1GMxsEb4oz4c65cxVmrnuXxiXwFhT5od1MAA=="/>
+            <sparkle:deltas>
+                <enclosure url="https://raw.githubusercontent.com/dubfonik/chirpee-releases/main/Chirpee6-5.delta" sparkle:deltaFrom="5" length="948674" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="X+kufvYVRkeZjp80edlbYsRmEuMjbXgFOjqHMzPSL9a75iH+6lFU1QyWGgBdV1iBcb75la3o7vuBqNhe1ip3BA=="/>
+                <enclosure url="https://raw.githubusercontent.com/dubfonik/chirpee-releases/main/Chirpee6-4.delta" sparkle:deltaFrom="4" length="3734758" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="fzngum22DLx8/QMMaX1LFG3X0WNpr6I5lPlMDBzvYTiXYIRZkLTGOyouwRCoQIZJrYnvS1EV6deBCbmttIeNAw=="/>
+                <enclosure url="https://raw.githubusercontent.com/dubfonik/chirpee-releases/main/Chirpee6-3.delta" sparkle:deltaFrom="3" length="3996182" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="xjea5ZssVZAFWPUOSn8JJgF+crSFxWnfcfN4S09sm57oa//mAlPkNtVQt3yy+Bw4R5DZGr6nt+lzZr7dPo9gDg=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
+            <title>0.4</title>
             <pubDate>Thu, 10 Dec 2026 22:01:04 +1100</pubDate>
             <sparkle:version>5</sparkle:version>
             <sparkle:shortVersionString>0.4</sparkle:shortVersionString>

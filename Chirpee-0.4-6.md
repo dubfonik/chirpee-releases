@@ -1,0 +1,5 @@
+- Settings… now comes to the front when the Settings window is already open behind another app.
+- Open Trace now brings the Trace viewer to the front, instead of sometimes opening it behind other apps.
+- While a Meeting records, its time in the menu bar is no longer red, so it's quieter when you share your screen.
+- Meetings have their own section in Settings, which shows whether System Audio Recording is allowed, and a ⚠ beside Meetings when something stops a Meeting or its summary from working. General is back to the essentials.
+- The menu has one Meetings button: ⋯ beside Start Meeting reopens your latest Meetings' notes, names or summaries, Stop Meeting shows the time, and Settings › Meetings lists every Meeting still kept.
