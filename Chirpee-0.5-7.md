@@ -1,0 +1,1 @@
+- After you update, give Chirpee a minute or two before you dictate or start a Meeting. It's getting a new, more accurate speech model (about 470 MB, downloaded once), and the pill shows how far it has got. The old model is deleted afterwards.

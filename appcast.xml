@@ -3,6 +3,22 @@
     <channel>
         <title>Chirpee</title>
         <item>
+            <title>0.5</title>
+            <pubDate>Tue, 15 Dec 2026 19:49:19 +1100</pubDate>
+            <sparkle:version>7</sparkle:version>
+            <sparkle:shortVersionString>0.5</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.2</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- After you update, give Chirpee a minute or two before you dictate or start a Meeting. It's getting a new, more accurate speech model (about 470 MB, downloaded once), and the pill shows how far it has got. The old model is deleted afterwards.
+]]></description>
+            <enclosure url="https://raw.githubusercontent.com/dubfonik/chirpee-releases/main/Chirpee-0.5-7.zip" length="15410396" type="application/octet-stream" sparkle:edSignature="9i+ekoFZ6039QS5bHVh5c14AEaqfHZ6jXdhBPURK0HCTfwgoeP0FQBE+bWnTiFbip7q6lbMaYezjU3uxpNwQBA=="/>
+            <sparkle:deltas>
+                <enclosure url="https://raw.githubusercontent.com/dubfonik/chirpee-releases/main/Chirpee7-6.delta" sparkle:deltaFrom="6" length="1825162" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="VblJ/itScvwCA32Tj1JVHKGknxZGDH8i+u1XQ+1EkzQwjSl33t0KnkUuOt606rRrgLTpj52XjN6agoxGzeGZCA=="/>
+                <enclosure url="https://raw.githubusercontent.com/dubfonik/chirpee-releases/main/Chirpee7-5.delta" sparkle:deltaFrom="5" length="1915542" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="LNCX+LAXbyS6U9VMceQT7KU9rxE3Aqo7iXxN9qUXO9Aws9Qwg9Hfv+lNY12dyWdmr5pMhiuH2eMoqkfs3qoSDA=="/>
+                <enclosure url="https://raw.githubusercontent.com/dubfonik/chirpee-releases/main/Chirpee7-4.delta" sparkle:deltaFrom="4" length="4191230" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="q0Uc+ia8TQuVoBDfkVQwAt7yRZVfV4AWkJaipnGCSitbXFrojAHmbic95Ooy6tSvcOjlQkAq1b6B4FSDLemVAA=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.4</title>
             <pubDate>Fri, 11 Dec 2026 16:01:53 +1100</pubDate>
             <sparkle:version>6</sparkle:version>
