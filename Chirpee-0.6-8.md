@@ -1,0 +1,4 @@
+- With Bluetooth earbuds, the pill now shows grey pulsing dots until your mic is actually listening, then plays the start sound, so your first words aren't lost.
+- If you let go before your mic was ready, Chirpee now says "Mic wasn't ready" instead of "No speech heard" or typing a stray "Mm-hmm". If the mic sends no sound for 4 seconds, it stops and says "The microphone isn't sending sound".
+- Dates, years and numbers read out digit by digit, such as "the thirtieth", "twenty twenty-six" or "zero zero four three", no longer stop Cleanup from tidying a Dictation, and neither does Cleanup writing out "there's" as "there are".
+- One word Cleanup wasn't sure of no longer throws away its whole tidy-up: only that word goes back to what you said. Cleanup's fixes of words that sound alike ("off" to "of", "clawed code" to "Claude Code") or only change their ending ("simple" to "simpler") now go in as it wrote them.

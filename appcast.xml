@@ -3,6 +3,25 @@
     <channel>
         <title>Chirpee</title>
         <item>
+            <title>0.6</title>
+            <pubDate>Thu, 17 Dec 2026 10:28:59 +1100</pubDate>
+            <sparkle:version>8</sparkle:version>
+            <sparkle:shortVersionString>0.6</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.2</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- With Bluetooth earbuds, the pill now shows grey pulsing dots until your mic is actually listening, then plays the start sound, so your first words aren't lost.
+- If you let go before your mic was ready, Chirpee now says "Mic wasn't ready" instead of "No speech heard" or typing a stray "Mm-hmm". If the mic sends no sound for 4 seconds, it stops and says "The microphone isn't sending sound".
+- Dates, years and numbers read out digit by digit, such as "the thirtieth", "twenty twenty-six" or "zero zero four three", no longer stop Cleanup from tidying a Dictation, and neither does Cleanup writing out "there's" as "there are".
+- One word Cleanup wasn't sure of no longer throws away its whole tidy-up: only that word goes back to what you said. Cleanup's fixes of words that sound alike ("off" to "of", "clawed code" to "Claude Code") or only change their ending ("simple" to "simpler") now go in as it wrote them.
+]]></description>
+            <enclosure url="https://raw.githubusercontent.com/dubfonik/chirpee-releases/main/Chirpee-0.6-8.zip" length="15456832" type="application/octet-stream" sparkle:edSignature="bLbYioYyTWS1fMDucm8HH4LltT+CJtGc96KLcnPRPVP8lDm3dHFLEpw+Qto2k42loQidLy8vRfJBzlYcI2TxDw=="/>
+            <sparkle:deltas>
+                <enclosure url="https://raw.githubusercontent.com/dubfonik/chirpee-releases/main/Chirpee8-7.delta" sparkle:deltaFrom="7" length="1053954" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976512" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="199eHrrumjub9Z4CKXjJGHQjI03vZExFRa84weN1ADkSIAxboJkks58QWslSTYueXv7WpG1Bz2Nxd9hCgU5gAQ=="/>
+                <enclosure url="https://raw.githubusercontent.com/dubfonik/chirpee-releases/main/Chirpee8-6.delta" sparkle:deltaFrom="6" length="1939534" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="8nAE5kKpDTTn03aoJbgHNzSW7jRXheo23JUjlAy/6rVgrpLTMLjU5TFzrcCUjqLYS8i35oMkcvPQ13ingN9GCA=="/>
+                <enclosure url="https://raw.githubusercontent.com/dubfonik/chirpee-releases/main/Chirpee8-5.delta" sparkle:deltaFrom="5" length="2021442" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Q3JLuDgksA7QvUXgQjcAg+CK/8fNcLcmDYHlb5shMk8PgTPZzUIn/8zrRAm0wOtWpv2T21v8VoCOZKn+tTAMAA=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.5</title>
             <pubDate>Tue, 15 Dec 2026 19:49:19 +1100</pubDate>
             <sparkle:version>7</sparkle:version>
@@ -36,27 +55,6 @@
                 <enclosure url="https://raw.githubusercontent.com/dubfonik/chirpee-releases/main/Chirpee6-5.delta" sparkle:deltaFrom="5" length="948674" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="X+kufvYVRkeZjp80edlbYsRmEuMjbXgFOjqHMzPSL9a75iH+6lFU1QyWGgBdV1iBcb75la3o7vuBqNhe1ip3BA=="/>
                 <enclosure url="https://raw.githubusercontent.com/dubfonik/chirpee-releases/main/Chirpee6-4.delta" sparkle:deltaFrom="4" length="3734758" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="fzngum22DLx8/QMMaX1LFG3X0WNpr6I5lPlMDBzvYTiXYIRZkLTGOyouwRCoQIZJrYnvS1EV6deBCbmttIeNAw=="/>
                 <enclosure url="https://raw.githubusercontent.com/dubfonik/chirpee-releases/main/Chirpee6-3.delta" sparkle:deltaFrom="3" length="3996182" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="xjea5ZssVZAFWPUOSn8JJgF+crSFxWnfcfN4S09sm57oa//mAlPkNtVQt3yy+Bw4R5DZGr6nt+lzZr7dPo9gDg=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>0.4</title>
-            <pubDate>Thu, 10 Dec 2026 22:01:04 +1100</pubDate>
-            <sparkle:version>5</sparkle:version>
-            <sparkle:shortVersionString>0.4</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.2</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[- Chirpee now needs macOS 14.2 or later.
-- The bottom of the menu shows which version of Chirpee you're running.
-- New: Meetings. Turn them on in Settings › General, and Start Meeting in the menu records your mic and the call's sound, then writes what was said into Meeting Notes, a Markdown file in a folder you choose. macOS asks once for System Audio Recording so Chirpee can hear the call. Dictation keeps working during a Meeting.
-- After a Meeting, a window lets you hear each Speaker, name them and give the Meeting a title. Chirpee learns your voice from your Dictations so your own lines say "Me". Name Speakers in the menu opens it again later.
-- Chirpee can write a Meeting Summary, with decisions and action items, beside the notes. Turn on "Write a Meeting Summary" under Meetings; it uses your Cleanup API key and sends the transcript, never the audio.
-- A Meeting's audio is kept for the number of days you choose in Settings, then deleted. Meeting Notes are never deleted.
-]]></description>
-            <enclosure url="https://raw.githubusercontent.com/dubfonik/chirpee-releases/main/Chirpee-0.4-5.zip" length="15107301" type="application/octet-stream" sparkle:edSignature="/Yy0DA+PhR40n0JtNuQL5kLCTTeIMriapacbXgi378ZDjPx0HySR4PoTwCcmB/hdKvlYCKvJ4wfmaigrjex8AQ=="/>
-            <sparkle:deltas>
-                <enclosure url="https://raw.githubusercontent.com/dubfonik/chirpee-releases/main/Chirpee5-4.delta" sparkle:deltaFrom="4" length="3696398" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="ZxZ6XRZL3WcqeplCrBN/397UxTAyZKjMMXblcFzvWMYX6kyucBFgZO5BySKYtPMX4lTdP3azGT/bDQAwVXZGAA=="/>
-                <enclosure url="https://raw.githubusercontent.com/dubfonik/chirpee-releases/main/Chirpee5-3.delta" sparkle:deltaFrom="3" length="3944246" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="K1pOIujopVgvenHpHieyiqzDVu9ORUaPhYSB3lPK/sZjHaMMRFZbIVptNWC2Q/W0+zT/00O0riF7HeTrdJZgCw=="/>
-                <enclosure url="https://raw.githubusercontent.com/dubfonik/chirpee-releases/main/Chirpee5-2.delta" sparkle:deltaFrom="2" length="3987774" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976448" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="KZCd6mOmVN8ucPATGwPybkWUlwHOKdiN7sdmnfA2g6nNiFc3pTxb5ehWITbh8sB2iAXCNtUqGnHaPoHaLSImDA=="/>
             </sparkle:deltas>
         </item>
         <item>
